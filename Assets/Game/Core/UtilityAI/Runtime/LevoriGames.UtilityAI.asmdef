@@ -1,0 +1,16 @@
+{
+    "name": "LevoriGames.UtilityAI",
+    "rootNamespace": "",
+    "references": [
+        "GUID:bb50c88a53caac34eb8e45876f222037"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
